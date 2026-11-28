@@ -1,0 +1,21 @@
+# Build / IDE
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.pdb
+
+# Secrets / config
+appsettings.json
+appsettings.*.json
+!appsettings.example.json
+*.pubxml
+*.pubxml.user
+
+# Database files
+*.bak
+*.mdf
+*.ldf
+*.db
+*.sqlite
